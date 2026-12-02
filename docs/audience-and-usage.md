@@ -100,13 +100,13 @@ time:
   alone as an audit evidence package.
 - **HTML** — Browseable, mobile-friendly view for both reference designs and
   reports. Once GitHub Pages is enabled, the same HTML is published at
-  `https://chandrapati.github.io/CSW-Compliance-Mapping/` (landing page:
+  `https://chandrapati.github.io/CSW-Compliance-Reference-Designs/` (landing page:
   [`index.html`](../index.html)).
 
 ## Folder structure
 
 ```
-CSW-Compliance-Mapping/
+CSW-Compliance-Reference-Designs/
 ├── README.md            ← compliance-mapping focus, asset library, scope notes
 ├── INDEX.md             ← control-ID lookup across all frameworks
 ├── docs/                ← background and navigation pages (this folder)
@@ -129,6 +129,7 @@ CSW-Compliance-Mapping/
 ├── NIS2/                ← EU essential & important entities
 ├── NERC-CIP/            ← North American bulk electric system (IT side)
 ├── TSA-Pipeline/        ← TSA-designated natural gas / oil pipelines (IT side)
+├── TSA-Rail/            ← TSA freight / passenger rail cybersecurity (IT side)
 ├── CIS-Controls-v8/     ← CIS Critical Security Controls v8.1 (IG2 lead)
 ├── NIST-CSF-2/          ← NIST Cybersecurity Framework 2.0 (Govern + 5 functions)
 ├── CMMC-2/              ← CMMC 2.0 (Level 2 lead, with L1 / L3 deltas)
